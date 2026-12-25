@@ -204,7 +204,7 @@ footer a { margin: 0 8px; }
     <h1>Amigravity</h1>
     <p class="lead" data-i18n="hero_lead">A modern Dock, live window overview (Ops), nested SubDocks, folder listing popups, MUI preferences, visual presets and plugins — built natively for AmigaOS 3.x.</p>
     <div class="cta">
-      <a class="btn primary" href="https://github.com/grzegorzmurdzek/Amigravity/releases/download/v1.4/Amigravity-1.4.lha" data-i18n="cta_download">Download v1.4</a>
+      <a class="btn primary" href="https://github.com/grzegorzmurdzek/Amigravity/releases/download/v1.4.1/Amigravity-1.4.1.lha" data-i18n="cta_download">Download v1.4.1</a>
       <a class="btn" href="https://github.com/grzegorzmurdzek/Amigravity" data-i18n="cta_github">View on GitHub</a>
     </div>
     <p class="meta" data-i18n="hero_meta">AmigaOS 3.x (68020+) &middot; MUI 3.8+ &middot; RTG &amp; AGA &middot; 10 languages</p>
@@ -405,8 +405,9 @@ footer a { margin: 0 8px; }
 
   <section id="news" class="wrap">
     <h2 data-i18n="news_title">Latest changes</h2>
-    <p class="sub" data-i18n="news_sub">Newest version: 1.4, 24 December 2026.</p>
+    <p class="sub" data-i18n="news_sub">Newest version: 1.4.1, 25 December 2026.</p>
     <div class="vers">
+      <div class="row"><b>1.4.1</b><p data-i18n="v141">Stays on the Workbench and public screens, not over games. Ops in the Dock has one switch, and the fields in the Preferences are labelled.</p></div>
       <div class="row"><b>1.4</b><ul>
         <li data-i18n="v14a"><strong>Seven new Dock plugins:</strong> Monitor, Disks, Screenshot, Timer with a stopwatch, Trash, Clipboard and Note.</li>
         <li data-i18n="v14b"><strong>Plugins have their own section</strong> in the Preferences: tick what is to be in the Dock.</li>
@@ -516,7 +517,7 @@ const I18N = {
     n7: '<strong>New top bar icons</strong> suit any palette and the system gadgets, and each can be replaced with your own picture with transparency. Preferences now have a list of sections instead of tabs, SubDocks have a settings window of their own, and the installer speaks ten languages.',
     nav_features: "Features", nav_shots: "Screenshots", nav_install: "Install", nav_locales: "Languages",
     hero_lead: "A modern Dock, live window overview (Ops), nested SubDocks, folder listing popups, MUI preferences, visual presets and plugins — built natively for AmigaOS 3.x.",
-    cta_download: "Download v1.4", cta_github: "View on GitHub",
+    cta_download: "Download v1.4.1", cta_github: "View on GitHub",
     hero_meta: "AmigaOS 3.x (68020+) · MUI 3.8+ · RTG & AGA · 10 languages",
     btn_play: "▶ Watch live demo", btn_pause: "⏸ Pause",
     feat_title: "Everything your Workbench was missing",
@@ -552,12 +553,13 @@ const I18N = {
     sep_t: "Separators",
     sep_p: "Ten styles in turn: 3D bevel, thin line, dotted, gap only, double bevel (AmiDock), 3D bar (ToolManager), your own picture and, new in 1.4, a grip of dots, a faint line, and a grip followed by faint lines.",
     news_title: "Latest changes",
-    news_sub: "Newest version: 1.4, 24 December 2026.",
+    news_sub: "Newest version: 1.4.1, 25 December 2026.",
     news_more: "What came with 1.2",
     news_all: "All versions on GitHub",
     v14a: "<strong>Seven new Dock plugins:</strong> Monitor, Disks, Screenshot, Timer with a stopwatch, Trash, Clipboard and Note.",
     v14b: "<strong>Plugins have their own section</strong> in the Preferences: tick what is to be in the Dock.",
     v14c: "<strong>More ways to set the look:</strong> three new separators, a label setting for each icon, and a clock with the date in any font.",
+    v141: "Stays on the Workbench and public screens, not over games. Ops in the Dock has one switch, and the fields in the Preferences are labelled.",
     v136: "Looks for newer versions and installs them at the press of a button, signature checked.",
     v135: "Lists in the Preferences open with a plain click on MUI 3.8 too. Slow graphics cards make the window pictures themselves.",
     v134: "Redraws only the icons that changed: 6 to 14 times faster in tests on emulated Amigas.",
@@ -600,7 +602,7 @@ const I18N = {
     n7: '<strong>Nowe ikony na górnej belce</strong> pasują do każdej palety i do systemowych gadżetów, a każdą można zastąpić własnym obrazkiem z przezroczystością. W Preferencjach zamiast kart jest lista działów, SubDocki dostały osobne okno ustawień, a instalator jest dostępny w dziesięciu językach.',
     nav_features: "Funkcje", nav_shots: "Zrzuty ekranu", nav_install: "Instalacja", nav_locales: "Języki",
     hero_lead: 'Nowoczesny Dock dla AmigaOS 3.x: podgląd otwartych okien (Ops), zagnieżdżone SubDocki, menu z zawartością katalogów, preferencje w MUI, gotowe style i wtyczki.',
-    cta_download: "Pobierz v1.4", cta_github: "Zobacz na GitHubie",
+    cta_download: "Pobierz v1.4.1", cta_github: "Zobacz na GitHubie",
     hero_meta: "AmigaOS 3.x (68020+) · MUI 3.8+ · RTG i AGA · 10 języków",
     btn_play: "▶ Obejrzyj film demo", btn_pause: "⏸ Pauza",
     feat_title: "Wszystko, czego brakowało w Workbenchu",
@@ -636,12 +638,13 @@ const I18N = {
     sep_t: 'Separatory',
     sep_p: "Dziesięć stylów po kolei: rowek 3D, cienka linia, kropki, sama przerwa, podwójny rowek (AmiDock), belka 3D (ToolManager), własny obrazek i trzy nowe z 1.4: uchwyt z kropek, delikatna kreska oraz uchwyt, a dalej kreski.",
     news_title: "Ostatnie zmiany",
-    news_sub: "Najnowsza wersja: 1.4 z 24 grudnia 2026.",
+    news_sub: "Najnowsza wersja: 1.4.1 z 25 grudnia 2026.",
     news_more: "Co pojawiło się w 1.2",
     news_all: "Wszystkie wersje na GitHubie",
     v14a: "<strong>Siedem nowych wtyczek Docka:</strong> Monitor, Dyski, Zrzut ekranu, Minutnik ze stoperem, Kosz, Schowek i Notatka.",
     v14b: '<strong>Wtyczki mają w Preferencjach własny dział:</strong> zaznaczasz te, które chcesz mieć w Docku.',
     v14c: '<strong>Więcej możliwości zmiany wyglądu:</strong> trzy nowe separatory, podpis ustawiany osobno dla każdej ikony i zegar z datą w dowolnej czcionce.',
+    v141: "Trzyma się Workbencha i ekranów publicznych, nie wchodzi na gry. Ops w Docku ma jeden przełącznik, a pola w Preferencjach są opisane.",
     v136: 'Sprawdza, czy jest nowsza wersja, i po naciśnięciu przycisku instaluje ją, weryfikując podpis.',
     v135: 'Listy w Preferencjach otwierają się zwykłym kliknięciem również na MUI 3.8. Przy wolnych kartach graficznych miniatury okien tworzy sama karta.',
     v134: 'Odrysowuje tylko te ikony, które się zmieniły: w testach na emulowanych Amigach od 6 do 14 razy szybciej.',
